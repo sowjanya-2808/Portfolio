@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sowjanya Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#f4f7ff;color:#222}
+header{background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;padding:70px 20px;text-align:center}
+.profile{width:170px;height:170px;border-radius:50%;border:5px solid #fff;object-fit:cover;cursor:pointer;transition:.3s}
+.profile:hover{transform:scale(1.08)}
+.btn{display:inline-block;background:#fff;color:#4f46e5;padding:12px 18px;margin:8px;border-radius:8px;text-decoration:none;font-weight:bold;transition:.3s}
+.btn:hover{transform:translateY(-4px);background:#ede9fe}
+nav{position:sticky;top:0;background:#fff;padding:15px;box-shadow:0 2px 10px rgba(0,0,0,.1);text-align:center;z-index:100}
+nav a{text-decoration:none;color:#4f46e5;margin:0 10px;font-weight:600}
+nav a:hover{color:#7c3aed}
+section{padding:60px 20px;max-width:1200px;margin:auto}
+h2{text-align:center;color:#4f46e5;margin-bottom:25px}
+.section-container{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
+.info-card{width:320px;background:#fff;border:2px solid #4f46e5;border-radius:15px;padding:20px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.08);transition:.3s}
+.info-card:hover{transform:translateY(-8px);border-color:#7c3aed}
+.skills{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.skill{background:#4f46e5;color:#fff;padding:10px 15px;border-radius:20px;transition:.3s}
+.skill:hover{background:#7c3aed;transform:scale(1.08)}
+.project-img{width:100%;height:180px;object-fit:cover;border-radius:10px;margin-bottom:10px}
+.certificate-img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.certificate-img:hover{
+    transform:scale(1.03);
+}
+.contact-card{background:#fff;padding:25px;border-radius:15px;border:2px solid #4f46e5}
+input,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{background:#4f46e5;color:#fff;border:none;padding:12px 20px;border-radius:8px;cursor:pointer}
+footer{background:#111827;color:#fff;text-align:center;padding:20px}
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.5);
+    z-index:999;
+}
+
+.popup-image{
+    width:90%;
+    height:90%;
+    object-fit:contain;
+    border-radius:10px;
+    
+
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.close{
+    position:absolute;
+    top:20px;
+    right:30px;
+    color:white;
+    font-size:35px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="profile.jpg" class="profile" onclick="openImage()"  alt="Profile">
+<h1>Baddula Sai Lakshmi Sowjanya</h1>
+<p>B.Tech CSE Student | Aspiring Software Engineer</p>
+<br>
+<a href="https://sowjanya-2808.github.io/Resume/" download class="btn">Download Resume</a>
+<a href="https://github.com/sowjanya-2808" class="btn">GitHub</a>
+<a href="https://www.linkedin.com/in/sai-lakshmi-sowjanya-baddula-64a5a0338?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="btn">LinkedIn</a>
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+<h2>About Me</h2>
+<div class="info-card" style="width:100%">
+Passionate Computer Science Engineering student interested in Software Development, Web Development, DBMS, Generative AI and Problem Solving.
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<div class="skill">HTML</div><div class="skill">CSS</div><div class="skill">Python</div><div class="skill">Basics of Java</div><div class="skill">SQL</div>
+<div class="skill">DBMS</div><div class="skill">Data Structures</div></div>
+
+</section>
+
+<section id="education">
+<h2>Education</h2>
+<div class="section-container">
+<div class="info-card"><h3>Seshadri Rao Gudlavalleru Engineering College</h3><p>B.Tech CSE</p><p><b>Current CGPA:</b> 9.21/10</p></div>
+<div class="info-card"><h3>Narayana Junior College</h3><p>Intermediate</p><p><b>Percentage:</b> 97.2%</p></div>
+<div class="info-card"><h3>Geetanjali EM TM High School</h3><p>SSC</p><p><b>Percentage:</b> 96.33%</p></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="section-container">
+<div class="info-card">
+<img src="project2.png" class="project-img" onclick="openImage('project2.png')">
+<h3>Portfolio Website</h3>
+<p>Responsive portfolio using HTML, CSS and JavaScript.</p>
+<a href="#" class="btn">View Project</a>
+</div>
+<div class="info-card">
+<img src="project1.png" class="project-img" onclick="openImage('project1.png')">
+<h3>Smart Crime Analytics System</h3>
+<p>Crime analytics platform using Python and MySQL.</p>
+<a href="https://github.com/sowjanya-2808/smart_crime_analytics_system" class="btn">View Project</a>
+</div>
+
+</div>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<div class="section-container">
+<div class="info-card"><img src="cert1.png" class="certificate-img" onclick="openImage('cert1.png')"><h3>Python Bootcamp with Lets Upgrade</h3></div>
+<div class="info-card"><img src="cert2.png" class="certificate-img" onclick="openImage('cert2.png')"><h3>Beginner:Introduction to Generative AI from Google Cloud Skills Boost</h3></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<div class="contact-card">
+<input placeholder="Your Name">
+<input placeholder="Your Email">
+<textarea rows="5" placeholder="Message"></textarea>
+<button onclick="alert('Message Submitted!')">Send</button>
+</div>
+</section>
+
+<footer>© 2026 Sowjanya Portfolio</footer>
+
+<div id="popup" class="popup">
+<span class="close" onclick="closeImage()">&times;</span>
+<img src="profile.jpg">
+</div>
+
+<script>
+function openImage(){document.getElementById('popup').style.display='block';}
+function closeImage(){document.getElementById('popup').style.display='none';}
+function openImage(imageSrc){
+    document.getElementById("imagePopup").style.display = "block";
+    document.getElementById("popupImage").src = imageSrc;
+}
+
+function closeImage(){
+    document.getElementById("imagePopup").style.display = "none";
+}
+</script>
+<div id="imagePopup" class="popup">
+    <span class="close" onclick="closeImage()">&times;</span>
+    <img id="popupImage" class="popup-image">
+</div>
+</body>
+</html>
