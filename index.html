@@ -6,25 +6,44 @@
 <title>Sowjanya Portfolio</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif}
-html{scroll-behavior:smooth}
-body{background:#f4f7ff;color:#222}
-header{background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;padding:70px 20px;text-align:center}
-.profile{width:170px;height:170px;border-radius:50%;border:5px solid #fff;object-fit:cover;cursor:pointer;transition:.3s}
-.profile:hover{transform:scale(1.08)}
-.btn{display:inline-block;background:#fff;color:#4f46e5;padding:12px 18px;margin:8px;border-radius:8px;text-decoration:none;font-weight:bold;transition:.3s}
-.btn:hover{transform:translateY(-4px);background:#ede9fe}
-nav{position:sticky;top:0;background:#fff;padding:15px;box-shadow:0 2px 10px rgba(0,0,0,.1);text-align:center;z-index:100}
-nav a{text-decoration:none;color:#4f46e5;margin:0 10px;font-weight:600}
-nav a:hover{color:#7c3aed}
-section{padding:60px 20px;max-width:1200px;margin:auto}
-h2{text-align:center;color:#4f46e5;margin-bottom:25px}
-.section-container{display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
-.info-card{width:320px;background:#fff;border:2px solid #4f46e5;border-radius:15px;padding:20px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.08);transition:.3s}
-.info-card:hover{transform:translateY(-8px);border-color:#7c3aed}
-.skills{display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
-.skill{background:#4f46e5;color:#fff;padding:10px 15px;border-radius:20px;transition:.3s}
-.skill:hover{background:#7c3aed;transform:scale(1.08)}
-.project-img{width:100%;height:180px;object-fit:cover;border-radius:10px;margin-bottom:10px}
+html{
+    scroll-behavior:smooth}
+body{
+    background:#f4f7ff;color:#222}
+header{
+    background:linear-gradient(135deg,#4f46e5,#7c3aed);color:#fff;padding:70px 20px;text-align:center}
+.profile{
+    width:170px;height:170px;border-radius:50%;border:5px solid #fff;object-fit:cover;cursor:pointer;transition:.3s}
+.profile:hover{
+    transform:scale(1.08)}
+.btn{
+    display:inline-block;background:#fff;color:#4f46e5;padding:12px 18px;margin:8px;border-radius:8px;text-decoration:none;font-weight:bold;transition:.3s}
+.btn:hover{
+    transform:translateY(-4px);background:#ede9fe}
+nav{
+    position:sticky;top:0;background:#fff;padding:15px;box-shadow:0 2px 10px rgba(0,0,0,.1);text-align:center;z-index:100}
+nav a{
+    text-decoration:none;color:#4f46e5;margin:0 10px;font-weight:600}
+nav a:hover{
+    color:#7c3aed}
+section{
+    padding:60px 20px;max-width:1200px;margin:auto}
+h2{
+    text-align:center;color:#4f46e5;margin-bottom:25px}
+.section-container{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:25px}
+.info-card{
+    width:320px;background:#fff;border:2px solid #4f46e5;border-radius:15px;padding:20px;text-align:center;box-shadow:0 4px 15px rgba(0,0,0,.08);transition:.3s}
+.info-card:hover{
+    transform:translateY(-8px);border-color:#7c3aed}
+.skills{
+    display:flex;justify-content:center;flex-wrap:wrap;gap:10px}
+.skill{
+    background:#4f46e5;color:#fff;padding:10px 15px;border-radius:20px;transition:.3s}
+.skill:hover{
+    background:#7c3aed;transform:scale(1.08)}
+.project-img{
+    width:100%;height:180px;object-fit:cover;border-radius:10px;margin-bottom:10px}
 .certificate-img{
     width:100%;
     height:180px;
@@ -37,10 +56,14 @@ h2{text-align:center;color:#4f46e5;margin-bottom:25px}
 .certificate-img:hover{
     transform:scale(1.03);
 }
-.contact-card{background:#fff;padding:25px;border-radius:15px;border:2px solid #4f46e5}
-input,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
-button{background:#4f46e5;color:#fff;border:none;padding:12px 20px;border-radius:8px;cursor:pointer}
-footer{background:#111827;color:#fff;text-align:center;padding:20px}
+.card{
+    background:#fff;padding:25px;border-radius:15px;border:2px solid #4f46e5}
+input,textarea{
+    width:100%;padding:12px;margin:8px 0;border:1px solid #ccc;border-radius:8px}
+button{
+    background:#4f46e5;color:#fff;border:none;padding:12px 20px;border-radius:8px;cursor:pointer}
+footer{
+    background:#111827;color:#fff;text-align:center;padding:20px}
 .popup{
     display:none;
     position:fixed;
@@ -149,13 +172,13 @@ Passionate Computer Science Engineering student interested in Software Developme
 
 <section id="contact">
 <h2>Contact</h2>
-<div class="contact-card">
-<input placeholder="Your Name">
-<input placeholder="Your Email">
-<textarea rows="5" placeholder="Message"></textarea>
-<button onclick="alert('Message Submitted!')">Send</button>
-</div>
-</section>
+<div class="card">
+  Email: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=baddulasowjanya5@gmail.com" target="_blank">
+Click here to contact me through email
+</a><br>
+  Phone: <a href="tel:+91 XXXX XXXX XX">+91 XXXX XXXX XX</a>
+</div></section>
+
 
 <footer>© 2026 Sowjanya Portfolio</footer>
 
